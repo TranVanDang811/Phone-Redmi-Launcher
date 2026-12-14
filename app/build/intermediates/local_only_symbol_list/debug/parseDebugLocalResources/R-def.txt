@@ -1,0 +1,9 @@
+R_DEF: Internal format may change without notice
+local
+string app_name
+string notification_service_label
+string phase1_description
+string phase1_status
+string phase1_subtitle
+string phase1_title
+style Theme.DANGLauncher

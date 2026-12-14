@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.5.2" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.dang.launcher.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.settings.APPLICATION_DETAILS_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/dang/launcher/MainActivity.kt"
+                            line="141"
+                            column="17"
+                            startOffset="5880"
+                            endLine="144"
+                            endColumn="18"
+                            endOffset="6035"/>
+                    </map>
+                    <map id="android.settings.SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/dang/launcher/MainActivity.kt"
+                            line="131"
+                            column="17"
+                            startOffset="5622"
+                            endLine="131"
+                            endColumn="49"
+                            endOffset="5654"/>
+                    </map>
+                    <map id="android.intent.action.DIAL (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/dang/launcher/feature/home/HomeViewModel.kt"
+                            line="157"
+                            column="13"
+                            startOffset="6375"
+                            endLine="157"
+                            endColumn="64"
+                            endOffset="6426"/>
+                        <location id="1"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/dang/launcher/feature/home/HomeViewModel.kt"
+                            line="159"
+                            column="13"
+                            startOffset="6456"
+                            endLine="159"
+                            endColumn="39"
+                            endOffset="6482"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.string.phase1_subtitle"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="4"
+            column="13"
+            startOffset="147"
+            endLine="4"
+            endColumn="35"
+            endOffset="169"/>
+        <location id="R.string.phase1_description"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="6"
+            column="13"
+            startOffset="283"
+            endLine="6"
+            endColumn="38"
+            endOffset="308"/>
+        <entry
+            name="model"
+            string="string[app_name(U),notification_service_label(U),phase1_title(D),phase1_subtitle(D),phase1_status(D),phase1_description(D)],style[Theme_DANGLauncher(U)];;;;"/>
+        <location id="R.string.phase1_title"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="3"
+            column="13"
+            startOffset="92"
+            endLine="3"
+            endColumn="32"
+            endOffset="111"/>
+        <location id="R.string.phase1_status"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="5"
+            column="13"
+            startOffset="206"
+            endLine="5"
+            endColumn="33"
+            endOffset="226"/>
+    </map>
+
+</incidents>

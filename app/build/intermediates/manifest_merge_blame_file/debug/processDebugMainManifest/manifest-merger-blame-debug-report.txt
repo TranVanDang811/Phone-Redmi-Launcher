@@ -1,0 +1,243 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.dang.launcher"
+4    android:versionCode="1"
+5    android:versionName="0.1.0-phase1" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:5:5-79
+12-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:5:22-76
+13    <!-- Optional approximate location only when user requests weather by current area -->
+14    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+14-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:7:5-81
+14-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:7:22-78
+15
+16    <!-- Minimum-privilege package visibility for Android 11+ Launcher & default apps -->
+17    <queries>
+17-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:10:5-33:15
+18        <intent>
+18-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:11:9-14:18
+19            <action android:name="android.intent.action.MAIN" />
+19-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:12:13-65
+19-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:12:21-62
+20
+21            <category android:name="android.intent.category.LAUNCHER" />
+21-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:13:13-73
+21-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:13:23-70
+22        </intent>
+23        <intent>
+23-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:15:9-17:18
+24            <action android:name="android.intent.action.DIAL" />
+24-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:16:13-65
+24-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:16:21-62
+25        </intent>
+26        <intent>
+26-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:18:9-21:18
+27            <action android:name="android.intent.action.SENDTO" />
+27-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:19:13-67
+27-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:19:21-64
+28
+29            <data android:scheme="smsto" />
+29-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:20:13-44
+29-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:20:19-41
+30        </intent>
+31        <intent>
+31-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:22:9-24:18
+32            <action android:name="android.media.action.IMAGE_CAPTURE" />
+32-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:23:13-73
+32-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:23:21-70
+33        </intent>
+34        <intent>
+34-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:25:9-28:18
+35            <action android:name="android.intent.action.VIEW" />
+35-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:26:13-65
+35-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:26:21-62
+36
+37            <data android:scheme="https" />
+37-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:20:13-44
+37-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:20:19-41
+38        </intent>
+39        <intent>
+39-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:29:9-32:18
+40            <action android:name="android.intent.action.VIEW" />
+40-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:26:13-65
+40-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:26:21-62
+41
+42            <data android:scheme="market" />
+42-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:20:13-44
+42-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:20:19-41
+43        </intent>
+44    </queries>
+45
+46    <permission
+46-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\transforms-4\305438604a2af43b0a70215157a73df1\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+47        android:name="com.dang.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+47-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\transforms-4\305438604a2af43b0a70215157a73df1\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+48        android:protectionLevel="signature" />
+48-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\transforms-4\305438604a2af43b0a70215157a73df1\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+49
+50    <uses-permission android:name="com.dang.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+50-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\transforms-4\305438604a2af43b0a70215157a73df1\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+50-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\transforms-4\305438604a2af43b0a70215157a73df1\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+51
+52    <application
+52-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:35:5-70:19
+53        android:allowBackup="false"
+53-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:36:9-36
+54        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+54-->[androidx.core:core:1.13.1] C:\Users\LENOVO\.gradle\caches\transforms-4\305438604a2af43b0a70215157a73df1\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+55        android:debuggable="true"
+56        android:extractNativeLibs="false"
+57        android:label="@string/app_name"
+57-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:37:9-41
+58        android:supportsRtl="true"
+58-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:38:9-35
+59        android:theme="@style/Theme.DANGLauncher"
+59-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:39:9-50
+60        android:usesCleartextTraffic="false" >
+60-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:40:9-45
+61        <activity
+61-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:42:9-58:20
+62            android:name="com.dang.launcher.MainActivity"
+62-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:43:13-41
+63            android:clearTaskOnLaunch="true"
+63-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:44:13-45
+64            android:excludeFromRecents="true"
+64-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:45:13-46
+65            android:exported="true"
+65-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:46:13-36
+66            android:launchMode="singleTask"
+66-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:47:13-44
+67            android:stateNotNeeded="true" >
+67-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:48:13-42
+68            <intent-filter>
+68-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:49:13-52:29
+69                <action android:name="android.intent.action.MAIN" />
+69-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:12:13-65
+69-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:12:21-62
+70
+71                <category android:name="android.intent.category.LAUNCHER" />
+71-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:13:13-73
+71-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:13:23-70
+72            </intent-filter>
+73            <intent-filter>
+73-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:53:13-57:29
+74                <action android:name="android.intent.action.MAIN" />
+74-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:12:13-65
+74-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:12:21-62
+75
+76                <category android:name="android.intent.category.HOME" />
+76-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:55:17-73
+76-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:55:27-70
+77                <category android:name="android.intent.category.DEFAULT" />
+77-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:56:17-76
+77-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:56:27-73
+78            </intent-filter>
+79        </activity>
+80
+81        <service
+81-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:60:9-68:19
+82            android:name="com.dang.launcher.service.notification.DangNotificationListenerService"
+82-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:61:13-81
+83            android:exported="true"
+83-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:62:13-36
+84            android:label="@string/notification_service_label"
+84-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:63:13-63
+85            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+85-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:64:13-87
+86            <intent-filter>
+86-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:65:13-67:29
+87                <action android:name="android.service.notification.NotificationListenerService" />
+87-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:66:17-99
+87-->C:\Users\LENOVO\.gemini\antigravity\scratch\dang-launcher\app\src\main\AndroidManifest.xml:66:25-96
+88            </intent-filter>
+89        </service>
+90
+91        <provider
+91-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\transforms-4\f4e43558b44a88ff5056f131ecc5dbaf\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+92            android:name="androidx.startup.InitializationProvider"
+92-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\transforms-4\f4e43558b44a88ff5056f131ecc5dbaf\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+93            android:authorities="com.dang.launcher.androidx-startup"
+93-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\transforms-4\f4e43558b44a88ff5056f131ecc5dbaf\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+94            android:exported="false" >
+94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\transforms-4\f4e43558b44a88ff5056f131ecc5dbaf\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+95            <meta-data
+95-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\transforms-4\f4e43558b44a88ff5056f131ecc5dbaf\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+96-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\transforms-4\f4e43558b44a88ff5056f131ecc5dbaf\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+97                android:value="androidx.startup" />
+97-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\transforms-4\f4e43558b44a88ff5056f131ecc5dbaf\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+98            <meta-data
+98-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\LENOVO\.gradle\caches\transforms-4\70d0b14ad78a3ca933e28b61d062639d\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+99-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\LENOVO\.gradle\caches\transforms-4\70d0b14ad78a3ca933e28b61d062639d\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:30:17-78
+100                android:value="androidx.startup" />
+100-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\LENOVO\.gradle\caches\transforms-4\70d0b14ad78a3ca933e28b61d062639d\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:31:17-49
+101            <meta-data
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+102                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+102-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+103                android:value="androidx.startup" />
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+104        </provider>
+105
+106        <activity
+106-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\LENOVO\.gradle\caches\transforms-4\184a46c72ce3026fd2c5f39e8b77ca47\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:23:9-25:39
+107            android:name="androidx.activity.ComponentActivity"
+107-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\LENOVO\.gradle\caches\transforms-4\184a46c72ce3026fd2c5f39e8b77ca47\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:24:13-63
+108            android:exported="true" />
+108-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\LENOVO\.gradle\caches\transforms-4\184a46c72ce3026fd2c5f39e8b77ca47\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:25:13-36
+109        <activity
+109-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\LENOVO\.gradle\caches\transforms-4\79ffe23d7e01d1eb82dd5ddc69dc9ea6\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+110            android:name="androidx.compose.ui.tooling.PreviewActivity"
+110-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\LENOVO\.gradle\caches\transforms-4\79ffe23d7e01d1eb82dd5ddc69dc9ea6\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+111            android:exported="true" />
+111-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\LENOVO\.gradle\caches\transforms-4\79ffe23d7e01d1eb82dd5ddc69dc9ea6\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+112
+113        <receiver
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+114            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+115            android:directBootAware="false"
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+116            android:enabled="true"
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+117            android:exported="true"
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+118            android:permission="android.permission.DUMP" >
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+120                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+123                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+124            </intent-filter>
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+126                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+126-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+129                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+129-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+129-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\transforms-4\cb3d17bc3ede2d84eb8f30cc95b7b8ba\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+130            </intent-filter>
+131        </receiver>
+132    </application>
+133
+134</manifest>

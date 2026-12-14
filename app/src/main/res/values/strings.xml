@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DANG Launcher – Senior Edition</string>
+    <string name="phase1_title">DANG Launcher</string>
+    <string name="phase1_subtitle">Senior Edition</string>
+    <string name="phase1_status">Phase 1: Khởi tạo dự án thành công</string>
+    <string name="phase1_description">Ứng dụng đã sẵn sàng cho Phase 2 (Giao diện màn hình chính 3 khu vực).</string>
+    <string name="notification_service_label">DANG Launcher – Hiển thị thông báo</string>
+</resources>

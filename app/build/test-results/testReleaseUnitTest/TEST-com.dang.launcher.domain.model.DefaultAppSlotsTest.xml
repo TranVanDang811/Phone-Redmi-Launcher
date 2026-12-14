@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.dang.launcher.domain.model.DefaultAppSlotsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-14T13:33:15" hostname="DANGCAP" time="0.027">
+  <properties/>
+  <testcase name="launcherSettings_normalizedClampsOutOfRangeValues" classname="com.dang.launcher.domain.model.DefaultAppSlotsTest" time="0.003"/>
+  <testcase name="launcherSettings_defaultsAreSeniorFriendly" classname="com.dang.launcher.domain.model.DefaultAppSlotsTest" time="0.0"/>
+  <testcase name="defaultAppSlots_containsEightUniquePositionsAndLabels" classname="com.dang.launcher.domain.model.DefaultAppSlotsTest" time="0.023"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
